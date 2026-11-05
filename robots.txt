@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://embstudios.com/sitemap.xml
